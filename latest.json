@@ -1,11 +1,11 @@
 {
  "format": 1,
  "key": "9daad1147531048a",
- "signature": "dDmvWHzsDOy6aItimhAm3tsb5ge7HMs718aBkd1Er6nluyPK4oV9a43SjPxVWTusBqaxltW8yC5hsPB9O3GmBw==",
+ "signature": "87dTleAwdqEzoOZBMe6LazaNqLsFkcFAFdn0MS3xsWrxz3z4E5s/wBTUuzqQxB1xs8i08S1Nz0TJPf5Uh+7aCQ==",
  "payload": {
   "app": "FX Terminal",
-  "published": "2026-11-29 19:50",
-  "latest": "2.1.150",
+  "published": "2026-11-30 15:51",
+  "latest": "2.1.172",
   "packages": [
    {
     "version": "2.1.82",
@@ -93,6 +93,19 @@
      "Исправлены падения (окно ATR, «Покупка/Продажа» при запуске) и зависание при фоновой загрузке; «Сделки» без зависаний на сортировке",
      "Обновления: пакеты для собранной программы могут нести библиотеки Python; откат возвращает прежний модуль Rust",
      "Обновления: после установки идут только проверки, перечисленные в пакете (раньше к ним добавлялись все тесты из пакета)"
+    ]
+   },
+   {
+    "version": "2.1.172",
+    "requires": "2.1.150",
+    "file": "packages/fx_update_2.1.172.zip",
+    "sha256": "c7b42dcf3c825a37760a1ab98f33eec9e5c173abbba354999711cae4fa2047c2",
+    "size": 1995942,
+    "date": "2026-11-30",
+    "build_rust": true,
+    "engine": true,
+    "changes": [
+     "Сборный выпуск 2.1.151–2.1.171 поверх 2.1.150: токен Finam зашифрован (DPAPI), fx_engine 0.16.4 (атомарный стакан, кластеры, защита от сбоев), окна тиков и «Опционы» без фризов, диаграммы в «Заметках», детектор наращивания (шаг не меньше 3 с), код разложен по разделам (options, ticks, dom, charts, algos, notes, alerts, market, settings), исправлено зависание фоновых потоков, прореживание автосохранений конфигурации"
     ]
    }
   ]
